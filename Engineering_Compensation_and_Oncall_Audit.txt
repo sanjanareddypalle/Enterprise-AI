@@ -1,0 +1,13 @@
+INTERNAL AUDIT: TECHNICAL COMPENSATION & ON-CALL SUSTAINABILITY
+Auditor: Global Total Rewards Committee | Date: May 2026
+
+1. SALARY BENCHMARK FINDINGS
+Benchmarking against the 2026 Radford Technology Survey reveals:
+- Tier-1 Engineers (Junior): Within 5% of market 50th percentile.
+- Tier-2 Engineers (Mid-level, 2-4 years tenure): 14.8% below 50th percentile market rate.
+- Tier-3 Engineers (Senior / Staff): 18.2% below market rate, particularly in Distributed Systems and DevOps.
+
+2. ON-CALL BURDEN ANALYSIS
+- Mean incident response pages per week increased by 41% between January and June 2026.
+- The company does not currently provide incident stipend pay or comp-time recovery for off-hours pages.
+- 65% of voluntary departures in Q2 held active on-call duties during the 60 days preceding resignation.

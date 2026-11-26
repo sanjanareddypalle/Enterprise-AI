@@ -1,0 +1,151 @@
+employee_id,department,role,tenure_years,salary_band,satisfaction_rating,workload_rating,status,exit_date,exit_reason
+EMP0001,Sales,Account Executive,4.6,Band 2 (Mid),5,5,Active,,None
+EMP0002,Product,Product Manager,0.7,Band 2 (Mid),7,6,Active,,None
+EMP0003,Product,Technical Writer,4.1,Band 4 (Lead),7,8,Active,,None
+EMP0004,Customer Success,Support Engineer,4.7,Band 2 (Mid),8,6,Active,,None
+EMP0005,Engineering,Frontend Developer,1.1,Band 4 (Lead),4,9,Exited,2026-03-24,Burnout & On-Call Stress
+EMP0006,Finance,Accountant,0.9,Band 3 (Senior),8,5,Active,,None
+EMP0007,Sales,Account Executive,4.1,Band 3 (Senior),6,5,Active,,None
+EMP0008,Engineering,Backend Engineer,4.0,Band 3 (Senior),4,8,Exited,2026-05-12,Burnout & On-Call Stress
+EMP0009,Engineering,DevOps Engineer,1.4,Band 4 (Lead),6,8,Exited,2026-05-11,RTO Policy / Remote Inflexibility
+EMP0010,Engineering,Frontend Developer,2.7,Band 1 (Junior),6,9,Exited,2026-04-25,RTO Policy / Remote Inflexibility
+EMP0011,Marketing,Growth Marketer,1.3,Band 2 (Mid),8,7,Active,,None
+EMP0012,Customer Success,CSM,2.5,Band 2 (Mid),6,4,Active,,None
+EMP0013,Customer Success,Support Engineer,4.0,Band 4 (Lead),9,7,Active,,None
+EMP0014,Product,UX Designer,3.4,Band 1 (Junior),3,8,Active,,None
+EMP0015,Sales,Sales Engineer,1.1,Band 4 (Lead),5,7,Active,,None
+EMP0016,Finance,Financial Analyst,3.3,Band 1 (Junior),8,5,Active,,None
+EMP0017,Engineering,DevOps Engineer,3.5,Band 1 (Junior),7,5,Active,,None
+EMP0018,Engineering,Frontend Developer,5.3,Band 3 (Senior),3,7,Exited,2026-03-25,Better Compensation Elsewhere
+EMP0019,Finance,Financial Analyst,1.2,Band 4 (Lead),7,6,Active,,None
+EMP0020,Product,Technical Writer,2.8,Band 2 (Mid),4,8,Active,,None
+EMP0021,Engineering,Frontend Developer,2.9,Band 4 (Lead),3,7,Exited,2026-05-10,Burnout & On-Call Stress
+EMP0022,Engineering,DevOps Engineer,0.5,Band 1 (Junior),2,9,Exited,2026-03-26,RTO Policy / Remote Inflexibility
+EMP0023,Sales,Account Executive,3.5,Band 4 (Lead),8,8,Active,,None
+EMP0024,Engineering,Cloud Engineer,4.1,Band 3 (Senior),7,5,Active,,None
+EMP0025,Sales,BDR,1.0,Band 4 (Lead),5,6,Active,,None
+EMP0026,Engineering,QA Specialist,3.0,Band 4 (Lead),5,8,Exited,2026-03-24,Better Compensation Elsewhere
+EMP0027,Customer Success,Support Engineer,0.8,Band 1 (Junior),7,5,Active,,None
+EMP0028,Engineering,Backend Engineer,1.7,Band 4 (Lead),5,8,Active,,None
+EMP0029,Engineering,Backend Engineer,2.0,Band 4 (Lead),6,10,Exited,2026-04-16,RTO Policy / Remote Inflexibility
+EMP0030,Finance,Financial Analyst,4.6,Band 1 (Junior),9,5,Exited,2026-03-26,Better Compensation Elsewhere
+EMP0031,Engineering,QA Specialist,0.9,Band 2 (Mid),8,6,Active,,None
+EMP0032,Product,Product Manager,3.9,Band 4 (Lead),7,8,Active,,None
+EMP0033,Marketing,Content Specialist,4.2,Band 3 (Senior),9,5,Active,,None
+EMP0034,Sales,Sales Engineer,3.0,Band 1 (Junior),9,5,Exited,2026-03-27,Better Compensation Elsewhere
+EMP0035,Engineering,Frontend Developer,5.3,Band 2 (Mid),3,10,Exited,2026-05-26,RTO Policy / Remote Inflexibility
+EMP0036,Customer Success,CSM,5.6,Band 1 (Junior),7,6,Active,,None
+EMP0037,Engineering,Cloud Engineer,4.6,Band 2 (Mid),6,8,Exited,2026-05-16,Burnout & On-Call Stress
+EMP0038,Customer Success,Implementation Specialist,3.2,Band 1 (Junior),9,6,Exited,2026-03-10,Better Compensation Elsewhere
+EMP0039,Engineering,Frontend Developer,1.4,Band 4 (Lead),7,5,Active,,None
+EMP0040,Engineering,DevOps Engineer,3.5,Band 3 (Senior),5,8,Active,,None
+EMP0041,Engineering,Frontend Developer,2.5,Band 1 (Junior),5,6,Active,,None
+EMP0042,Sales,Sales Engineer,4.8,Band 4 (Lead),6,6,Active,,None
+EMP0043,Customer Success,Support Engineer,5.3,Band 1 (Junior),8,7,Active,,None
+EMP0044,Customer Success,Implementation Specialist,5.0,Band 3 (Senior),6,7,Active,,None
+EMP0045,Customer Success,CSM,1.7,Band 4 (Lead),7,5,Active,,None
+EMP0046,Engineering,DevOps Engineer,2.7,Band 3 (Senior),6,7,Active,,None
+EMP0047,Sales,Sales Engineer,4.2,Band 3 (Senior),5,7,Active,,None
+EMP0048,Engineering,Frontend Developer,0.7,Band 4 (Lead),4,10,Exited,2026-03-22,Better Compensation Elsewhere
+EMP0049,Engineering,Cloud Engineer,4.4,Band 1 (Junior),8,6,Active,,None
+EMP0050,Engineering,Cloud Engineer,5.7,Band 3 (Senior),4,7,Active,,None
+EMP0051,Product,Technical Writer,2.7,Band 4 (Lead),7,7,Active,,None
+EMP0052,Engineering,Backend Engineer,4.2,Band 2 (Mid),6,8,Active,,None
+EMP0053,Product,Product Manager,2.2,Band 2 (Mid),7,8,Active,,None
+EMP0054,Product,UX Designer,4.2,Band 4 (Lead),4,6,Active,,None
+EMP0055,Engineering,QA Specialist,2.3,Band 2 (Mid),5,6,Active,,None
+EMP0056,Engineering,Cloud Engineer,1.8,Band 4 (Lead),4,8,Active,,None
+EMP0057,Engineering,QA Specialist,1.6,Band 4 (Lead),5,6,Active,,None
+EMP0058,Sales,Account Executive,5.4,Band 1 (Junior),6,6,Active,,None
+EMP0059,Customer Success,Implementation Specialist,3.3,Band 1 (Junior),6,7,Active,,None
+EMP0060,Engineering,Backend Engineer,4.2,Band 3 (Senior),7,8,Active,,None
+EMP0061,Customer Success,Implementation Specialist,3.0,Band 2 (Mid),9,7,Active,,None
+EMP0062,Engineering,DevOps Engineer,5.1,Band 3 (Senior),8,8,Active,,None
+EMP0063,Sales,Sales Engineer,2.9,Band 3 (Senior),7,7,Active,,None
+EMP0064,Customer Success,Support Engineer,1.3,Band 2 (Mid),7,5,Active,,None
+EMP0065,Engineering,Backend Engineer,2.3,Band 4 (Lead),5,8,Active,,None
+EMP0066,Engineering,QA Specialist,5.7,Band 1 (Junior),8,8,Active,,None
+EMP0067,Product,UX Designer,2.1,Band 4 (Lead),6,7,Active,,None
+EMP0068,Product,UX Designer,2.9,Band 1 (Junior),6,7,Active,,None
+EMP0069,Customer Success,Support Engineer,5.9,Band 1 (Junior),6,4,Active,,None
+EMP0070,Sales,Account Executive,5.3,Band 2 (Mid),8,7,Exited,2026-04-24,Better Compensation Elsewhere
+EMP0071,Sales,Sales Engineer,2.0,Band 4 (Lead),5,8,Active,,None
+EMP0072,Engineering,QA Specialist,0.8,Band 3 (Senior),2,7,Exited,2026-03-17,RTO Policy / Remote Inflexibility
+EMP0073,Engineering,DevOps Engineer,1.8,Band 4 (Lead),8,6,Active,,None
+EMP0074,Product,UX Designer,4.7,Band 2 (Mid),3,7,Active,,None
+EMP0075,Finance,Financial Analyst,3.7,Band 3 (Senior),9,7,Active,,None
+EMP0076,Marketing,Content Specialist,0.9,Band 2 (Mid),8,4,Active,,None
+EMP0077,Sales,BDR,4.8,Band 3 (Senior),7,5,Active,,None
+EMP0078,Product,UX Designer,0.6,Band 4 (Lead),3,9,Active,,None
+EMP0079,Finance,Accountant,4.4,Band 4 (Lead),8,7,Active,,None
+EMP0080,Product,Technical Writer,3.8,Band 3 (Senior),3,8,Active,,None
+EMP0081,Customer Success,Support Engineer,4.6,Band 4 (Lead),9,6,Active,,None
+EMP0082,Engineering,DevOps Engineer,2.5,Band 3 (Senior),6,9,Exited,2026-03-26,Better Compensation Elsewhere
+EMP0083,Engineering,Backend Engineer,3.2,Band 2 (Mid),7,8,Active,,None
+EMP0084,Sales,Account Executive,2.1,Band 4 (Lead),7,7,Active,,None
+EMP0085,Product,Technical Writer,2.4,Band 3 (Senior),6,8,Active,,None
+EMP0086,Engineering,DevOps Engineer,1.2,Band 2 (Mid),6,8,Exited,2026-04-16,Burnout & On-Call Stress
+EMP0087,Engineering,QA Specialist,5.9,Band 3 (Senior),5,7,Active,,None
+EMP0088,Engineering,DevOps Engineer,2.2,Band 2 (Mid),2,9,Exited,2026-04-25,RTO Policy / Remote Inflexibility
+EMP0089,Engineering,Frontend Developer,3.1,Band 4 (Lead),2,9,Exited,2026-06-13,Better Compensation Elsewhere
+EMP0090,Engineering,Cloud Engineer,3.7,Band 1 (Junior),6,9,Exited,2026-03-17,RTO Policy / Remote Inflexibility
+EMP0091,Sales,BDR,3.8,Band 2 (Mid),8,8,Active,,None
+EMP0092,Marketing,Growth Marketer,5.2,Band 4 (Lead),6,4,Active,,None
+EMP0093,Marketing,Content Specialist,3.9,Band 3 (Senior),7,5,Active,,None
+EMP0094,Engineering,Cloud Engineer,1.4,Band 4 (Lead),8,8,Active,,None
+EMP0095,Engineering,DevOps Engineer,2.1,Band 3 (Senior),7,5,Active,,None
+EMP0096,Sales,Sales Engineer,4.8,Band 2 (Mid),9,6,Active,,None
+EMP0097,Sales,Sales Engineer,5.0,Band 1 (Junior),7,7,Exited,2026-06-13,RTO Policy / Remote Inflexibility
+EMP0098,Engineering,Backend Engineer,5.7,Band 4 (Lead),8,5,Active,,None
+EMP0099,Customer Success,Implementation Specialist,2.3,Band 3 (Senior),7,4,Exited,2026-05-28,Better Compensation Elsewhere
+EMP0100,Sales,Sales Engineer,3.4,Band 4 (Lead),6,8,Active,,None
+EMP0101,Sales,Sales Engineer,5.8,Band 4 (Lead),7,7,Active,,None
+EMP0102,Sales,Account Executive,2.3,Band 4 (Lead),8,5,Active,,None
+EMP0103,Product,UX Designer,1.9,Band 1 (Junior),6,6,Active,,None
+EMP0104,Sales,BDR,3.0,Band 1 (Junior),7,8,Active,,None
+EMP0105,Sales,Account Executive,1.6,Band 2 (Mid),8,8,Active,,None
+EMP0106,Engineering,QA Specialist,4.9,Band 2 (Mid),2,10,Exited,2026-03-17,Personal Reasons
+EMP0107,Marketing,Growth Marketer,5.7,Band 2 (Mid),8,6,Active,,None
+EMP0108,Engineering,Backend Engineer,5.9,Band 2 (Mid),5,8,Active,,None
+EMP0109,Engineering,QA Specialist,3.3,Band 2 (Mid),6,8,Active,,None
+EMP0110,Engineering,QA Specialist,2.0,Band 1 (Junior),4,10,Exited,2026-04-24,Burnout & On-Call Stress
+EMP0111,Engineering,QA Specialist,4.7,Band 4 (Lead),6,6,Active,,None
+EMP0112,Finance,Financial Analyst,3.6,Band 2 (Mid),9,4,Active,,None
+EMP0113,Engineering,Backend Engineer,4.4,Band 4 (Lead),5,8,Active,,None
+EMP0114,Finance,Financial Analyst,3.3,Band 3 (Senior),9,4,Active,,None
+EMP0115,Product,UX Designer,0.6,Band 2 (Mid),4,6,Active,,None
+EMP0116,Product,UX Designer,2.4,Band 4 (Lead),5,9,Active,,None
+EMP0117,Finance,Accountant,5.3,Band 1 (Junior),7,6,Active,,None
+EMP0118,Finance,Financial Analyst,2.9,Band 1 (Junior),6,7,Active,,None
+EMP0119,Engineering,Frontend Developer,5.5,Band 1 (Junior),2,9,Exited,2026-05-21,RTO Policy / Remote Inflexibility
+EMP0120,Engineering,Backend Engineer,3.6,Band 2 (Mid),2,10,Exited,2026-04-25,Better Compensation Elsewhere
+EMP0121,Engineering,Backend Engineer,4.0,Band 4 (Lead),2,10,Exited,2026-05-27,RTO Policy / Remote Inflexibility
+EMP0122,Engineering,Frontend Developer,5.9,Band 3 (Senior),7,7,Active,,None
+EMP0123,Product,UX Designer,1.6,Band 4 (Lead),3,7,Active,,None
+EMP0124,Engineering,Frontend Developer,3.7,Band 3 (Senior),5,9,Exited,2026-03-28,Better Compensation Elsewhere
+EMP0125,Sales,Account Executive,5.5,Band 4 (Lead),7,6,Active,,None
+EMP0126,Sales,Sales Engineer,1.7,Band 2 (Mid),6,5,Active,,None
+EMP0127,Marketing,Content Specialist,2.2,Band 4 (Lead),8,5,Exited,2026-03-19,Better Compensation Elsewhere
+EMP0128,Engineering,DevOps Engineer,1.2,Band 3 (Senior),6,6,Active,,None
+EMP0129,Engineering,Backend Engineer,5.8,Band 3 (Senior),6,5,Active,,None
+EMP0130,Product,Product Manager,1.3,Band 2 (Mid),6,8,Active,,None
+EMP0131,Engineering,Backend Engineer,0.6,Band 1 (Junior),6,8,Active,,None
+EMP0132,Customer Success,CSM,1.1,Band 2 (Mid),8,5,Active,,None
+EMP0133,Sales,BDR,5.0,Band 3 (Senior),5,6,Active,,None
+EMP0134,Engineering,Cloud Engineer,2.2,Band 4 (Lead),3,8,Exited,2026-06-24,RTO Policy / Remote Inflexibility
+EMP0135,Marketing,Growth Marketer,3.7,Band 2 (Mid),6,7,Active,,None
+EMP0136,Sales,Sales Engineer,0.7,Band 3 (Senior),8,6,Active,,None
+EMP0137,Customer Success,Support Engineer,5.9,Band 3 (Senior),8,4,Active,,None
+EMP0138,Engineering,DevOps Engineer,5.8,Band 4 (Lead),3,7,Exited,2026-03-20,RTO Policy / Remote Inflexibility
+EMP0139,Engineering,QA Specialist,1.6,Band 2 (Mid),5,7,Active,,None
+EMP0140,Sales,BDR,0.5,Band 2 (Mid),9,7,Active,,None
+EMP0141,Sales,Account Executive,4.1,Band 1 (Junior),7,6,Exited,2026-05-10,Better Compensation Elsewhere
+EMP0142,Engineering,Backend Engineer,3.4,Band 1 (Junior),6,5,Active,,None
+EMP0143,Product,Product Manager,5.7,Band 1 (Junior),7,8,Active,,None
+EMP0144,Product,Product Manager,0.8,Band 4 (Lead),6,6,Active,,None
+EMP0145,Product,UX Designer,0.9,Band 1 (Junior),4,6,Active,,None
+EMP0146,Engineering,QA Specialist,4.0,Band 3 (Senior),8,7,Active,,None
+EMP0147,Product,Technical Writer,2.9,Band 1 (Junior),7,7,Active,,None
+EMP0148,Engineering,DevOps Engineer,2.8,Band 4 (Lead),4,7,Active,,None
+EMP0149,Engineering,Frontend Developer,2.6,Band 2 (Mid),7,5,Active,,None
+EMP0150,Engineering,Cloud Engineer,1.0,Band 1 (Junior),6,6,Active,,None

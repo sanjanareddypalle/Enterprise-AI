@@ -1,0 +1,16 @@
+EXECUTIVE REPORT: Q1 & Q2 2026 EMPLOYEE ENGAGEMENT & PULSE SURVEY
+Published: July 2026 | People & Culture Analytics Department
+
+1. OVERVIEW & METHODOLOGY
+The biannual company-wide pulse survey captured responses from 1,240 employees across Engineering, Product, Sales, Marketing, and Customer Support. Overall employee satisfaction dropped from 82% in Q4 2025 to 64% in Q2 2026.
+
+2. KEY DRIVERS OF DISSATISFACTION
+- Work-Life Balance: 68% of Engineering employees reported high to severe workload stress, up 24 points year-over-year.
+- Return to Office Mandate: The new mandatory 4-day on-site policy introduced in February 2026 received a 78% negative sentiment rating among software developers and site reliability engineers. Commute times averaged 55 minutes each way.
+- Leadership Transparency: 54% expressed concern over sudden shifts in corporate executive messaging regarding remote flexibility.
+- Compensation Benchmarking: 46% of respondents indicated that base pay in technical tracks has fallen 12-18% below current local market median compensation.
+
+3. DEPARTMENTAL BREAKDOWN
+- Cloud Engineering: Net Promoter Score (eNPS) declined to -28. Critical complaints centered on 24/7 on-call rotations and cancelled remote days.
+- Enterprise Sales: Satisfaction remained moderate (71%), with primary complaints focusing on quota increases rather than workplace policy.
+- Customer Success: Reported steady retention, but noted cross-functional friction with engineering teams during major software releases.

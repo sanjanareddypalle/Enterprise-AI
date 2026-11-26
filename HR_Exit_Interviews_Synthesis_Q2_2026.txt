@@ -1,0 +1,14 @@
+CONFIDENTIAL HR REPORT: Q1 & Q2 2026 EXIT INTERVIEW THEMATIC SYNTHESIS
+Prepared by: Senior Talent Retention Partner
+
+1. ATTRITION VELOCITY
+Voluntary turnover accelerated significantly in Q2 2026, totaling 42 voluntary resignations compared to 14 in Q2 2025. Over 62% of departures occurred in Engineering and Product Architecture.
+
+2. PRIMARY STATED EXIT REASONS (RANK ORDER):
+1. Inflexible In-Office Mandate (Cited by 71% of departing engineers): Resigning staff explicitly stated they secured fully remote positions at competing technology firms offering equal or higher compensation.
+2. Burnout & On-Call Rotation Fatigue (Cited by 48%): Departing mid-level engineers cited severe fatigue from staffing shortages following the initial wave of resignations, creating a compounding turnover loop.
+3. Total Compensation Gap (Cited by 41%): Inability of HR to offer retention equity or market salary adjustments.
+
+3. REPRESENTATIVE EXIT PASSAGES:
+- Senior Cloud Engineer (Tenure 2.4 years): "The sudden 4-day RTO mandate broke the promise made when I joined. Spending two hours a day in traffic just to do Zoom calls in an open office makes no sense when competing tech companies are remote-friendly."
+- Staff DevOps Specialist (Tenure 3.1 years): "On-call was manageable with a full team. Once two seniors quit over the RTO rule, the remaining three of us were on-call every other week with no additional compensation."
